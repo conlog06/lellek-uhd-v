@@ -4,6 +4,11 @@
 
 **Download:** neueste Version unter [Releases](https://github.com/conlog06/lellek-uhd-v/releases/latest) – `LellekHUD-26.3-x.y.z.jar` in den `mods`-Ordner legen (benötigt Fabric Loader ≥ 0.19.5, Fabric API und Java 25).
 
+## Neu in 1.5.0
+
+- **Launcher-Verbindung**: LellekHUD meldet dem LellekClient jede Sekunde die FPS (Datei `lellek/perf.json`) – für FPS-Verlauf und Vergleiche im Launcher.
+- **Benchmark**: Startet der Launcher einen Benchmark, misst LellekHUD die FPS bei mehreren Sichtweiten (Kamera dreht sich dabei langsam) und stellt danach alles zurück. Ergebnis in `lellek/benchmark-result.json`.
+
 ## Neu in 1.4.2
 
 - **Maustasten-Fix für 26.3**: Minecraft nummeriert die Maustasten seit 26.3 anders (links = 1 statt 0). Dadurch öffnete Linksklick im HUD-Editor die Einstellungen statt zu ziehen, und CPS/Farbwähler/Karte reagierten falsch. Jetzt werden überall Minecrafts eigene Konstanten benutzt.
